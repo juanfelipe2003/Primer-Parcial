@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "TiendaRopaApp",
+    "slug": "TiendaRopaApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/store.jpg",
+    "scheme": "tiendaropaapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/store.jpg",
+        "backgroundColor": "#000000"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/store.jpg"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/store.jpg",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#000000"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "splash": {
+      "image": "./assets/images/store.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    }
+  }
+}
